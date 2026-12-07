@@ -28,7 +28,7 @@ Based in Hamedan, Iran. I specialize in building **clean, maintainable, and prod
 `Redis` • `Docker` • `Microservices` • `TDD`
 
 ### 💬 Ask me about  
-`Django` • `DRF` • `Celery` • `PostgreSQL` • `RabbitMQ`
+`Django` • `DRF` • `Celery` • `PostgreSQL` • `RabbitMQ`• `Docker`
 
 ### 🎯 Goal for this year  
 Ship **clean, well‑tested**, and **maintainable** backend code — and grow as a backend engineer.
